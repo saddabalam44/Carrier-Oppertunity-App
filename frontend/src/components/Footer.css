@@ -1,0 +1,9 @@
+.footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #475569;
+  background: rgba(255, 255, 255, 0.45);
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  margin-top: 50px;
+}
